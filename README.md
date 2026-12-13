@@ -16,7 +16,7 @@
 
 <p>
   <img alt="Open-source libraries" src="https://img.shields.io/badge/open--source%20libraries-8%20on%20npm-020617?style=flat-square&logo=npm&logoColor=CB3837">
-  <img alt="Live products" src="https://img.shields.io/badge/live%20products-8-020617?style=flat-square&logo=vercel&logoColor=white">
+  <img alt="Live products" src="https://img.shields.io/badge/live%20products-18-020617?style=flat-square&logo=vercel&logoColor=white">
   <img alt="Focus" src="https://img.shields.io/badge/focus-agents%20%C2%B7%20MCP%20%C2%B7%20CI%20safety%20%C2%B7%20security-020617?style=flat-square">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jayblast-spec&style=flat-square&color=1D4ED8&label=profile%20views">
 </p>
@@ -39,7 +39,7 @@ I treat product strategy, architecture, security, data, interface and deployment
 |---|---|
 | Open-source libraries | **8** TypeScript packages on npm, each with CI, a test suite and docs |
 | MCP tooling | A conformance suite ([mcp-conform](https://github.com/jayblast-spec/mcp-conform)), a live badge registry ([mcp-registry](https://jayblast-spec.github.io/mcp-registry/)) and a version bridge |
-| Live products | [Negotiator](https://ainegotiator.digital), [OwnEnvoy](https://ownenvoy-two.vercel.app), [BE PRESIDENT](https://powerfulseat.online), [GrantScout](https://grant-scout-jayblast.vercel.app), [ExposureWatch](https://exposurewatch-sigma.vercel.app), [SmartInvite](https://smartinvite-vt6z.vercel.app), [AI Certified](https://aicertified.digital), [AI Human](https://aihuman.digital) |
+| Live products | **18** in production ([see all](#-live-products)), including [Aegis](https://aegistrust.digital), [Negotiator](https://ainegotiator.digital), [OwnEnvoy](https://ownenvoy-two.vercel.app), [AgentProof](https://agentproof-ten.vercel.app), [ContractLens](https://contractlens-rho.vercel.app) and [OmniSim](https://omnisim-bice.vercel.app) |
 | Core domains | AI agents, developer tooling, security, founder infrastructure, simulation |
 | Architecture | TypeScript, Node.js, Next.js, Tailwind CSS, Supabase Postgres with explicit row-level security, Vercel |
 
@@ -152,11 +152,18 @@ Each tool starts from a documented gap. These are the sources behind the most im
 
 ## 🚀 Live Products
 
+18 products in production. Every link below is live; click through and use them.
+
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h4><a href="https://aegistrust.digital">Aegis</a></h4>
+      <p>Guardrails for autonomous AI agents: spending limits, approval rules, permission scopes and an append-only audit log of every decision.</p>
+      <a href="https://aegistrust.digital"><img alt="Live" src="https://img.shields.io/badge/live-aegistrust.digital-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/aegis">source</a>
+    </td>
+    <td width="33%" valign="top">
       <h4><a href="https://ainegotiator.digital">Negotiator</a></h4>
-      <p>Cheapest-price finder that ranks seller quotes for a product, with comparisons run in an isolated sandbox.</p>
+      <p>Cheapest-price finder that ranks seller quotes for a product and writes a negotiation script so you pay even less.</p>
       <a href="https://ainegotiator.digital"><img alt="Live" src="https://img.shields.io/badge/live-ainegotiator.digital-22C55E?style=flat-square"></a>
     </td>
     <td width="33%" valign="top">
@@ -164,45 +171,93 @@ Each tool starts from a documented gap. These are the sources behind the most im
       <p>Authority and consent for voice agents: governed mandates, consented voice sessions and verifiable receipts.</p>
       <a href="https://ownenvoy-two.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-OwnEnvoy-22C55E?style=flat-square"></a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
-      <h4><a href="https://powerfulseat.online">BE PRESIDENT</a></h4>
-      <p>Global leadership and governance simulator.</p>
-      <a href="https://powerfulseat.online"><img alt="Live" src="https://img.shields.io/badge/live-powerfulseat.online-22C55E?style=flat-square"></a>
+      <h4><a href="https://agentproof-ten.vercel.app">AgentProof</a></h4>
+      <p>Pre-launch testing for AI agents: prompt injection, unsafe tool calls and policy breaches, graded before production.</p>
+      <a href="https://agentproof-ten.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-AgentProof-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/agentproof">source</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://contractlens-rho.vercel.app">ContractLens</a></h4>
+      <p>Paste a contract and get red flags, missing terms and unfair clauses explained in plain English before you sign.</p>
+      <a href="https://contractlens-rho.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-ContractLens-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/contractlens">source</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://intelligence-vault.vercel.app">Intelligence Vault</a></h4>
+      <p>Evidence-aware professional network: every post shows its evidence status and authorship is cryptographically signed.</p>
+      <a href="https://intelligence-vault.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Intelligence%20Vault-22C55E?style=flat-square"></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/jayblast-spec/grant-scout">GrantScout</a></h4>
-      <p>AI agent that finds real funding programs for solo, non-incorporated founders.</p>
-      <a href="https://grant-scout-jayblast.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-GrantScout-22C55E?style=flat-square"></a>
+      <h4><a href="https://omnisim-bice.vercel.app">OmniSim</a></h4>
+      <p>Stress-test big decisions through a panel of AI perspectives: reactions, risks, assumptions and scenario branches.</p>
+      <a href="https://omnisim-bice.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-OmniSim-22C55E?style=flat-square"></a>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/jayblast-spec/exposure-watch">ExposureWatch</a></h4>
+      <h4><a href="https://cooldown-caller.vercel.app">Cooldown Caller</a></h4>
+      <p>Voice agent that phones you the moment a rate-limited action is available again. Fail-closed, 38 automated tests.</p>
+      <a href="https://cooldown-caller.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Cooldown%20Caller-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/cooldown-caller">source</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://brightkin-studio-director.vercel.app">BrightKin Studio Director</a></h4>
+      <p>Multi-agent analytics over ClickHouse: ask in plain English, and every answer traces back to the data.</p>
+      <a href="https://brightkin-studio-director.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Studio%20Director-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/brightkin-studio-director">source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://arknet-digital-store.ark-store.workers.dev">ArkNet Digital Store</a></h4>
+      <p>Crypto-native storefront: pay in USDC/USDT on Solana, verified on-chain, delivered instantly. Runs on Cloudflare Workers.</p>
+      <a href="https://arknet-digital-store.ark-store.workers.dev"><img alt="Live" src="https://img.shields.io/badge/live-Digital%20Store-22C55E?style=flat-square"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://corpindex-global-prime.vercel.app">CorpIndex</a></h4>
+      <p>Ranks and certifies leading companies with data-driven corporate intelligence.</p>
+      <a href="https://corpindex-global-prime.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-CorpIndex-22C55E?style=flat-square"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://grant-scout-jayblast.vercel.app">GrantScout</a></h4>
+      <p>AI agent that finds real funding programs for solo, non-incorporated founders.</p>
+      <a href="https://grant-scout-jayblast.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-GrantScout-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/grant-scout">source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://exposurewatch-sigma.vercel.app">ExposureWatch</a></h4>
       <p>Privacy-first check of whether an email or password has appeared in a known breach.</p>
-      <a href="https://exposurewatch-sigma.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-ExposureWatch-22C55E?style=flat-square"></a>
+      <a href="https://exposurewatch-sigma.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-ExposureWatch-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/exposure-watch">source</a>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://smartinvite-vt6z.vercel.app">SmartInvite</a></h4>
       <p>AI-powered invitations with instant RSVP collection; guests reply without installing an app.</p>
       <a href="https://smartinvite-vt6z.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-SmartInvite-22C55E?style=flat-square"></a>
     </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://aicertified.digital">AI Certified</a></h4>
+      <p>AI-literacy quiz show: 15 questions on AI literacy, prompt engineering and web dev, game-show style.</p>
+      <a href="https://aicertified.digital"><img alt="Live" src="https://img.shields.io/badge/live-aicertified.digital-22C55E?style=flat-square"></a>
+    </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h4><a href="https://aicertified.digital">AI Certified</a></h4>
-      <p>AI-literacy quiz show: 15 questions on AI literacy, prompt engineering and web dev, styled after Who Wants to Be a Millionaire.</p>
-      <a href="https://aicertified.digital"><img alt="Live" src="https://img.shields.io/badge/live-aicertified.digital-22C55E?style=flat-square"></a>
-    </td>
-    <td width="33%" valign="top">
       <h4><a href="https://aihuman.digital">AI Human</a></h4>
-      <p>12 questions, 3 minutes: a personalised AI career map matched to your personality, sector and experience level.</p>
+      <p>12 questions, 3 minutes: a personalised AI career map matched to your personality, sector and experience.</p>
       <a href="https://aihuman.digital"><img alt="Live" src="https://img.shields.io/badge/live-aihuman.digital-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top"></td>
+    <td width="33%" valign="top">
+      <h4><a href="https://powerfulseat.online">BE PRESIDENT</a></h4>
+      <p>Global leadership and governance simulator.</p>
+      <a href="https://powerfulseat.online"><img alt="Live" src="https://img.shields.io/badge/live-powerfulseat.online-22C55E?style=flat-square"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://publish-window-keeper.vercel.app">Publish Window Keeper</a></h4>
+      <p>Cooldown and rate-limit tracker for recurring posts, with Gemini reasoning.</p>
+      <a href="https://publish-window-keeper.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Window%20Keeper-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/publish-window-keeper">source</a>
+    </td>
   </tr>
 </table>
-
-**Hackathon agents (live):** [Brightkin Studio Director](https://brightkin-studio-director.vercel.app) ([source](https://github.com/jayblast-spec/brightkin-studio-director)), a Director and Compliance agent network on Google ADK and Gemini · [Publish Window Keeper](https://publish-window-keeper.vercel.app) ([source](https://github.com/jayblast-spec/publish-window-keeper)), cooldown and rate-limit math with Gemini reasoning.
 
 <details>
 <summary><b>📦 Earlier product builds (source available, archived)</b></summary>
@@ -212,7 +267,7 @@ Each tool starts from a documented gap. These are the sources behind the most im
 |---|---|
 | AI and operational intelligence | [BriefOS](https://github.com/jayblast-spec/briefos) · [MeetingMind](https://github.com/jayblast-spec/meetingmind) · [OpsIntel](https://github.com/jayblast-spec/opsintel) · [Orbit](https://github.com/jayblast-spec/orbit) |
 | Founder and business infrastructure | [FounderSignal](https://github.com/jayblast-spec/FounderSignal) · [PitchReady](https://github.com/jayblast-spec/pitchready) · [Startup Doc Generator](https://github.com/jayblast-spec/startup-doc-generator) · [InvoiceKit](https://github.com/jayblast-spec/invoicekit) · [RoleForge](https://github.com/jayblast-spec/roleforge) |
-| Security and trust | [AgentProof](https://github.com/jayblast-spec/agentproof) · [ContractLens](https://github.com/jayblast-spec/contractlens) · [ThreatPulse](https://github.com/jayblast-spec/threatpulse) · [SafeLink](https://github.com/jayblast-spec/safelink) · [TrustSignal](https://github.com/jayblast-spec/trustsignal) · [BreachCost](https://github.com/jayblast-spec/breachcost) · [PortGuard](https://github.com/jayblast-spec/portguard) |
+| Security and trust | [ThreatPulse](https://github.com/jayblast-spec/threatpulse) · [SafeLink](https://github.com/jayblast-spec/safelink) · [TrustSignal](https://github.com/jayblast-spec/trustsignal) · [BreachCost](https://github.com/jayblast-spec/breachcost) · [PortGuard](https://github.com/jayblast-spec/portguard) |
 | Developer and data tools | [DevPulse](https://github.com/jayblast-spec/devpulse) · [SubnetPilot](https://github.com/jayblast-spec/subnetpilot) · [Africa Map](https://github.com/jayblast-spec/africa-map) |
 
 </details>
