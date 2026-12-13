@@ -156,102 +156,108 @@ Each tool starts from a documented gap. These are the sources behind the most im
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://aegistrust.digital">Aegis</a></h4>
       <p>Guardrails for autonomous AI agents: spending limits, approval rules, permission scopes and an append-only audit log of every decision.</p>
       <a href="https://aegistrust.digital"><img alt="Live" src="https://img.shields.io/badge/live-aegistrust.digital-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/aegis">source</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://ainegotiator.digital">Negotiator</a></h4>
       <p>Cheapest-price finder that ranks seller quotes for a product and writes a negotiation script so you pay even less.</p>
       <a href="https://ainegotiator.digital"><img alt="Live" src="https://img.shields.io/badge/live-ainegotiator.digital-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://ownenvoy-two.vercel.app">OwnEnvoy</a></h4>
       <p>Authority and consent for voice agents: governed mandates, consented voice sessions and verifiable receipts.</p>
       <a href="https://ownenvoy-two.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-OwnEnvoy-22C55E?style=flat-square"></a>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://agentproof-ten.vercel.app">AgentProof</a></h4>
       <p>Pre-launch testing for AI agents: prompt injection, unsafe tool calls and policy breaches, graded before production.</p>
       <a href="https://agentproof-ten.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-AgentProof-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/agentproof">source</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://contractlens-rho.vercel.app">ContractLens</a></h4>
       <p>Paste a contract and get red flags, missing terms and unfair clauses explained in plain English before you sign.</p>
       <a href="https://contractlens-rho.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-ContractLens-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/contractlens">source</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://intelligence-vault.vercel.app">Intelligence Vault</a></h4>
       <p>Evidence-aware professional network: every post shows its evidence status and authorship is cryptographically signed.</p>
       <a href="https://intelligence-vault.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Intelligence%20Vault-22C55E?style=flat-square"></a>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://omnisim-bice.vercel.app">OmniSim</a></h4>
       <p>Stress-test big decisions through a panel of AI perspectives: reactions, risks, assumptions and scenario branches.</p>
       <a href="https://omnisim-bice.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-OmniSim-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://cooldown-caller.vercel.app">Cooldown Caller</a></h4>
       <p>Voice agent that phones you the moment a rate-limited action is available again. Fail-closed, 38 automated tests.</p>
       <a href="https://cooldown-caller.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Cooldown%20Caller-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/cooldown-caller">source</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://brightkin-studio-director.vercel.app">BrightKin Studio Director</a></h4>
       <p>Multi-agent analytics over ClickHouse: ask in plain English, and every answer traces back to the data.</p>
       <a href="https://brightkin-studio-director.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Studio%20Director-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/brightkin-studio-director">source</a>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://arknet-digital-store.ark-store.workers.dev">ArkNet Digital Store</a></h4>
       <p>Crypto-native storefront: pay in USDC/USDT on Solana, verified on-chain, delivered instantly. Runs on Cloudflare Workers.</p>
       <a href="https://arknet-digital-store.ark-store.workers.dev"><img alt="Live" src="https://img.shields.io/badge/live-Digital%20Store-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://corpindex-global-prime.vercel.app">CorpIndex</a></h4>
       <p>Ranks and certifies leading companies with data-driven corporate intelligence.</p>
       <a href="https://corpindex-global-prime.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-CorpIndex-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://grant-scout-jayblast.vercel.app">GrantScout</a></h4>
       <p>AI agent that finds real funding programs for solo, non-incorporated founders.</p>
       <a href="https://grant-scout-jayblast.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-GrantScout-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/grant-scout">source</a>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://exposurewatch-sigma.vercel.app">ExposureWatch</a></h4>
       <p>Privacy-first check of whether an email or password has appeared in a known breach.</p>
       <a href="https://exposurewatch-sigma.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-ExposureWatch-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/exposure-watch">source</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://smartinvite-vt6z.vercel.app">SmartInvite</a></h4>
       <p>AI-powered invitations with instant RSVP collection; guests reply without installing an app.</p>
       <a href="https://smartinvite-vt6z.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-SmartInvite-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://aicertified.digital">AI Certified</a></h4>
       <p>AI-literacy quiz show: 15 questions on AI literacy, prompt engineering and web dev, game-show style.</p>
       <a href="https://aicertified.digital"><img alt="Live" src="https://img.shields.io/badge/live-aicertified.digital-22C55E?style=flat-square"></a>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://aihuman.digital">AI Human</a></h4>
       <p>12 questions, 3 minutes: a personalised AI career map matched to your personality, sector and experience.</p>
       <a href="https://aihuman.digital"><img alt="Live" src="https://img.shields.io/badge/live-aihuman.digital-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://powerfulseat.online">BE PRESIDENT</a></h4>
       <p>Global leadership and governance simulator.</p>
       <a href="https://powerfulseat.online"><img alt="Live" src="https://img.shields.io/badge/live-powerfulseat.online-22C55E?style=flat-square"></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://publish-window-keeper.vercel.app">Publish Window Keeper</a></h4>
       <p>Cooldown and rate-limit tracker for recurring posts, with Gemini reasoning.</p>
       <a href="https://publish-window-keeper.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-Window%20Keeper-22C55E?style=flat-square"></a> · <a href="https://github.com/jayblast-spec/publish-window-keeper">source</a>
